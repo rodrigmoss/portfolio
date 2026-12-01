@@ -1,4 +1,4 @@
-# rodrigoportillo — CLAUDE.md
+# portfolio — CLAUDE.md
 
 Web personal de Rodrigo Portillo. Sitio estático (HTML + CSS + JS planos, sin build ni
 dependencias), publicado en Vercel. Lee también `docs/BITACORA.md` (historial y pendientes).
@@ -7,7 +7,8 @@ dependencias), publicado en Vercel. Lee también `docs/BITACORA.md` (historial y
 - **Nunca** poner correo ni teléfono en la web ni en el CV. El contacto es solo
   LinkedIn (`https://www.linkedin.com/in/rodrigo-portillo-b22568b7`) y GitHub
   (`https://github.com/rodrigmoss`).
-- El **texto de la web va en inglés**. Las conversaciones, commits, README y docs, en español.
+- El **texto de la web va en inglés**. El README también, porque es la portada
+  pública del repo. Las conversaciones, commits y docs, en español.
 - Los datos (fechas, cifras, empresas) salen del CV (`cv.pdf`). No inventar logros ni métricas.
 - Sin frameworks ni dependencias npm salvo que Rodrigo lo pida. Si un cambio lo exige,
   justifícalo antes.
