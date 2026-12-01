@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodrigo Portillo — Product builder</title>
+<meta name="description" content="Product builder and two-time founder. I build AI products with agents in the loop: specs agents can execute, MCP access to product data, and evals that gate what ships. Barcelona.">
+<meta name="author" content="Rodrigo Portillo">
+<meta name="theme-color" content="#dce4df">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rodrigo Portillo — Product builder">
+<meta property="og:description" content="Product builder and two-time founder. I build AI products with agents in the loop. Barcelona.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Rodrigo Portillo</a>
+    <ul>
+      <li><a class="l" href="#in-progress">Building</a></li>
+      <li><a class="l" href="#how">How I work</a></li>
+      <li><a class="l" href="#done">Shipped</a></li>
+      <li><a class="l" href="#contact">Contact</a></li>
+      <li class="mono bcn">BCN · GMT+1</li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">Product builder · 2× founder · AI agents</p>
+      <h1>I build products <span class="soft">with agents in the loop.</span></h1>
+      <p class="lead">Ten years taking B2B SaaS and AI products from 0 to 1. I start from user interviews and product data, decide what to build, and stay on it until the metric moves. Today the team includes agents: specs they can execute, MCP access to product data, and evals that decide what ships.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#in-progress">See what I'm building</a>
+        <a class="btn" href="#how">How I work</a>
+      </div>
+    </div>
+    <ol class="ladder" aria-label="Five states, from Inbox to Done">
+      <li data-s="1"><span class="mono">01</span><span class="nm">Inbox</span><i class="bars"></i></li>
+      <li data-s="2"><span class="mono">02</span><span class="nm">Ready</span><i class="bars"></i></li>
+      <li data-s="3"><span class="mono">03</span><span class="nm">In progress</span><i class="bars"></i></li>
+      <li data-s="4"><span class="mono">04</span><span class="nm">In review</span><i class="bars"></i></li>
+      <li data-s="5"><span class="mono">05</span><span class="nm">Done</span><i class="bars"></i></li>
+    </ol>
+  </header>
+
+  <dl class="facts">
+    <div><dt class="mono">0→1 since</dt><dd class="num">2016</dd></div>
+    <div><dt class="mono">Companies founded</dt><dd class="num">2</dd></div>
+    <div><dt class="mono">Shipped for</dt><dd>Inditex · EasyJet · Decathlon · HP Canada</dd></div>
+  </dl>
+</div>
+
+<!-- HOW I WORK -->
+<section class="how" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="sec-hd">
+      <div><p class="eyebrow">Operating model</p><h2 id="h-how">How I work now</h2></div>
+      <p class="sec-sub">Every ticket on this page moves through the same five states. Agents do real work in each one; people decide what is worth doing.</p>
+    </div>
+    <ol class="loop">
+      <li data-s="1"><span class="mono">01 · Inbox</span><i class="bars"></i><h3>Signal</h3><p>User interviews and product data, PostHog funnels first, decide what is worth building.</p></li>
+      <li data-s="2"><span class="mono">02 · Ready</span><i class="bars"></i><h3>Spec</h3><p>Business context and user research become specs an agent can execute.</p></li>
+      <li data-s="3"><span class="mono">03 · In progress</span><i class="bars"></i><h3>Build</h3><p>Research, coding, design and QA agents ship next to engineers, wired to PostHog, GitHub and Linear over MCP.</p></li>
+      <li data-s="4"><span class="mono">04 · In review</span><i class="bars"></i><h3>Evaluate</h3><p>Offline evals with custom datasets and LLM-as-judge track task success and precision.</p></li>
+      <li data-s="5"><span class="mono">05 · Done</span><i class="bars"></i><h3>Measure</h3><p>It is done when the metric moves in production, not when the code merges.</p></li>
+    </ol>
+  </div>
+</section>
+
+<nav class="statebar" aria-label="Jump to a state">
+  <ol>
+    <li data-s="3"><a href="#in-progress" data-target="in-progress"><span class="mono">03</span>In progress<span class="count">2</span></a></li>
+    <li data-s="4"><a href="#in-review" data-target="in-review"><span class="mono">04</span>In review<span class="count">2</span></a></li>
+    <li data-s="5"><a href="#done" data-target="done"><span class="mono">05</span>Done<span class="count">4</span></a></li>
+    <li data-s="2"><a href="#ready" data-target="ready"><span class="mono">02</span>Ready<span class="count">1</span></a></li>
+    <li data-s="1"><a href="#inbox" data-target="inbox"><span class="mono">01</span>Inbox<span class="count">3</span></a></li>
+  </ol>
+</nav>
+
+<main>
+  <!-- 03 IN PROGRESS -->
+  <section class="state dark" id="in-progress" aria-labelledby="h-progress">
+    <div class="wrap">
+      <div class="state-head">
+        <span class="mono">03 / 05</span>
+        <h2 id="h-progress">In progress</h2>
+        <p class="what">Shipping now, with engineers and agents in the same loop.</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature" data-s="3">
+          <div class="f-id">
+            <div class="top"><span class="mono">RP-2025</span><span class="mono">Jan 2025 – now</span></div>
+            <i class="bars"></i>
+            <h3>Entrelampistas</h3>
+            <p class="role">Co-founder · Product Lead · EdTech</p>
+          </div>
+          <div class="f-body">
+            <p class="desc">I own the product strategy and roadmap, and prioritise on PostHog funnel data. The delivery loop is AI-native: agents ship alongside the engineers.</p>
+            <ul class="did">
+              <li>Research, coding, design and QA agents working from specs built on user research.</li>
+              <li>Agents connected to PostHog, GitHub and Linear over MCP: they query product data, ship code and manage the backlog.</li>
+              <li>Offline evals with custom datasets and LLM-as-judge to iterate on prompts and skills.</li>
+            </ul>
+            <div class="meta"><span>newsletter <b>250+ subscribers</b></span><span>self-serve analytics <b>+86% satisfaction</b></span></div>
+          </div>
+        </article>
+        <article class="feature" data-s="3">
+          <div class="f-id">
+            <div class="top"><span class="mono">RP-2026</span><span class="mono">2026 – now</span></div>
+            <i class="bars"></i>
+            <h3>Independent</h3>
+            <p class="role">AI Product Consultant &amp; Builder</p>
+          </div>
+          <div class="f-body">
+            <p class="desc">Designing and shipping AI agent integrations into the systems of two companies, from the first use case to the quality gate.</p>
+            <ul class="did">
+              <li>Prioritising the use cases where an agent actually pays off.</li>
+              <li>Wiring MCP tools into the systems the teams already use.</li>
+              <li>Gating quality with evals before anything reaches users.</li>
+            </ul>
+            <div class="meta"><span>clients <b>2</b></span><span>Barcelona</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <!-- 04 IN REVIEW -->
+    <section class="state" id="in-review" aria-labelledby="h-review">
+      <div class="state-head">
+        <span class="mono">04 / 05</span>
+        <h2 id="h-review">In review</h2>
+        <p class="what">Built and running. Now it has to prove itself against evals and real users.</p>
+      </div>
+      <div class="board">
+        <article class="ticket" data-s="4">
+          <div class="top"><span class="mono">RP-PR-01</span><span class="mono">pre-launch</span></div>
+          <i class="bars"></i>
+          <h3>Sports data agent</h3>
+          <p class="role">Agent-native product</p>
+          <p class="desc">A product on the SportMonks API where the main user is an agent. The tools are designed for an LLM to call, not for a person to click.</p>
+        </article>
+        <article class="ticket" data-s="4">
+          <div class="top"><span class="mono">RP-PR-02</span><span class="mono">iterating</span></div>
+          <i class="bars"></i>
+          <h3>Agent skills library</h3>
+          <p class="role">Research · design · editing · front-end</p>
+          <p class="desc">Reusable skills that encode how a team works, each one tuned against offline evals with custom datasets and LLM-as-judge.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 DONE -->
+    <section class="state" id="done" aria-labelledby="h-done">
+      <div class="state-head">
+        <span class="mono">05 / 05</span>
+        <h2 id="h-done">Done</h2>
+        <p class="what">Shipped and measured. Each ticket closed on a result.</p>
+      </div>
+      <div>
+        <ol class="log">
+          <li data-s="5">
+            <span class="mono yr">2023 – 24</span>
+            <div><h3>Hubtype</h3><p class="role">Project Manager · Conversational AI</p></div>
+            <p class="res">Shipped Agent Assist, a real-time AI knowledge base for contact-centre agents, for Inditex, EasyJet and Decathlon.</p>
+            <p class="fig num">−12%<span class="mono">escalations</span></p>
+          </li>
+          <li data-s="5">
+            <span class="mono yr">2021 – 22</span>
+            <div><h3>Pubgenius</h3><p class="role">Product &amp; Project Manager</p></div>
+            <p class="res">Led the pivot and relaunch of Checkmate on onboarding A/B tests. Built the product function as engineering grew 9&nbsp;→&nbsp;22.</p>
+            <p class="fig num">100K<span class="mono">subscribers · 6 mo</span></p>
+          </li>
+          <li data-s="5">
+            <span class="mono yr">2016 – 20</span>
+            <div><h3>LnPhi</h3><p class="role">Co-founder · Software studio</p></div>
+            <p class="res">Grew the studio to 17 clients, HP Canada included. Took Nea from spec to launch and raised €230K in non-dilutive funding.</p>
+            <p class="fig num">39<span class="mono">people</span></p>
+          </li>
+          <li data-s="5">
+            <span class="mono yr">2014 – 17</span>
+            <div><h3>Earlier</h3><p class="role">Professor · Consultant</p></div>
+            <p class="res">Taught data-driven venture building at Universidad Iberoamericana.</p>
+            <p class="fig num" aria-hidden="true"></p>
+          </li>
+        </ol>
+        <a class="more" href="cv.pdf" download>Full history in the CV (PDF) <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- 02 READY -->
+    <section class="state" id="ready" aria-labelledby="h-ready">
+      <div class="state-head">
+        <span class="mono">02 / 05</span>
+        <h2 id="h-ready">Ready</h2>
+        <p class="what">Scoped, criteria agreed, waiting for the right team.</p>
+      </div>
+      <div class="board one">
+        <article class="ticket" data-s="2">
+          <div class="top"><span class="mono">RP-NEXT</span><span class="mono">open</span></div>
+          <i class="bars"></i>
+          <h3>Next role: product engineer or PM on an AI or dev-tools team</h3>
+          <p class="desc">A small team that owns its product end to end, talks to users every week and ships fast. Remote or Barcelona.</p>
+          <div class="meta"><span>criteria <b>0→1 · agents · data</b></span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 01 INBOX -->
+    <section class="state" id="inbox" aria-labelledby="h-inbox">
+      <div class="state-head">
+        <span class="mono">01 / 05</span>
+        <h2 id="h-inbox">Inbox</h2>
+        <p class="what">Ideas in triage. Nothing committed yet.</p>
+      </div>
+      <div class="board three">
+        <article class="ticket idea" data-s="1">
+          <div class="top"><span class="mono">RP-IDEA-01</span><span class="mono">build</span></div>
+          <i class="bars"></i>
+          <h3>Open-source the sports MCP server</h3>
+          <p class="desc">Publish the tools behind the sports agent so anyone can plug them into their own agent.</p>
+        </article>
+        <article class="ticket idea" data-s="1">
+          <div class="top"><span class="mono">RP-IDEA-02</span><span class="mono">writing</span></div>
+          <i class="bars"></i>
+          <h3>Write-up: evaluating agent skills</h3>
+          <p class="desc">What I learned measuring skills with LLM-as-judge, including where the judge was wrong.</p>
+        </article>
+        <article class="ticket idea" data-s="1">
+          <div class="top"><span class="mono">RP-IDEA-03</span><span class="mono">research</span></div>
+          <i class="bars"></i>
+          <h3>Multi-agent orchestration</h3>
+          <p class="desc">Context engineering for teams of specialised agents.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section" aria-labelledby="h-road">
+      <div class="sec-hd">
+        <div><p class="eyebrow">Roadmap view</p><h2 id="h-road">The same tickets, on a timeline</h2></div>
+        <span class="mono">2014 → <span id="road-end">2027</span> · colour = state</span>
+      </div>
+      <div class="gantt-scroll"><div class="gantt" id="gantt"></div></div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="section" id="toolkit" aria-labelledby="h-kit">
+      <div class="sec-hd">
+        <div><p class="eyebrow">Labels</p><h2 id="h-kit">Toolkit</h2></div>
+        <span class="mono">ES · EN · CA · IT · FR</span>
+      </div>
+      <div class="kit">
+        <div><h3>AI &amp; agents</h3><p>MCP (PostHog, Firebase, GitHub, Linear), offline evals with custom datasets and LLM-as-judge, agent skills, context engineering, multi-agent orchestration.</p></div>
+        <div><h3>Build &amp; ship</h3><p>Claude Code, spec-driven development, GitHub, Vercel, Linear, Notion.</p></div>
+        <div><h3>Data &amp; experiments</h3><p>PostHog, Mixpanel, Firebase, Tableau, SQL. Funnels, onboarding experiments, A/B tests, usage analytics.</p></div>
+        <div><h3>Product</h3><p>0→1, discovery, user interviews, MVPs and prototypes, pricing, building product teams from zero.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="h-contact">
+      <p class="eyebrow">Contact</p>
+      <h2 id="h-contact">Something for the inbox?</h2>
+      <p class="lead">Hiring a product engineer or PM for an AI or developer-tools product, or putting agents into production? Send me a message on LinkedIn.</p>
+      <div class="row">
+        <div class="ctas">
+          <a class="btn primary" href="https://www.linkedin.com/in/rodrigo-portillo-b22568b7">Message me on LinkedIn</a>
+          <a class="btn" href="https://github.com/rodrigmoss">GitHub</a>
+          <a class="btn" href="cv.pdf" download>CV (PDF)</a>
+        </div>
+        <div class="foot"><span class="logo" aria-hidden="true"></span><span class="mono">RODRIGO PORTILLO · BARCELONA · <span id="year">2026</span></span></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer></footer>
+</body>
+</html>

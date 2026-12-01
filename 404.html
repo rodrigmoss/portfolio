@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found · Rodrigo Portillo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dce4df;--ink:#1e1a17;--muted:#5a4c43;--card:#f2eee6;--s3:#2c4fa3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo","Helvetica Neue",Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+main{max-width:1040px;margin:0 auto;padding:0 24px;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-weight:800;font-size:clamp(44px,8.4vw,88px);line-height:.95;letter-spacing:-.035em;margin:0}
+p{margin:0;max-width:520px;font-size:17px}
+.btn{align-self:flex-start;display:inline-flex;padding:13px 18px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--card)}
+.btn:hover{background:var(--s3);border-color:var(--s3)}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">RP-404 · Won't do</p>
+  <h1>This ticket doesn't exist.</h1>
+  <p>The page you were looking for was closed, moved, or never made it out of the inbox.</p>
+  <a class="btn" id="home" href="/">Back to the board</a>
+<script>
+/* En GitHub Pages de proyecto (usuario.github.io/repo/) la home no está en "/" */
+if(location.hostname.endsWith("github.io")){var seg=location.pathname.split("/")[1];if(seg)document.getElementById("home").href="/"+seg+"/";}
+</script>
+</main>
+</body>
+</html>
