@@ -2,7 +2,7 @@
 
 Personal site of Rodrigo Portillo, AI Product Owner and product builder in Barcelona.
 
-**Live: [rodrigoportillo.vercel.app](https://rodrigoportillo.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/rodrigo-portillo-b22568b7) · [CV](cv.pdf)
+**Live: [rodrigoportillo.vercel.app](https://rodrigoportillo.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/rodrigo-portillo-b22568b7) ·
 
 <p>
   <img src="docs/screenshot.png" alt="Portfolio home page on desktop" width="72%">
