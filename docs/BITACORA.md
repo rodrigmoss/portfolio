@@ -1,15 +1,11 @@
 # Bitácora
 
-## Estado actual (2026-11-17)
-- Web publicada en Vercel desde `main`: https://rodrigoportillo.vercel.app
-- Repo: `rodrigmoss/rodrigoportillo`. PR #1 fusionado (con merge normal, no squash).
+## Estado actual (2026-12-01)
+- Web publicada en Vercel: https://rodrigoportillo.vercel.app
+- Repo público `rodrigmoss/portfolio`, creado el 2026-12-01 con un solo commit a partir del
+  repo privado anterior. El README está en inglés porque es la portada para quien visita GitHub.
 
 ## Pendiente
-- [ ] **Privacidad del historial.** El commit `40d0d75` (en `main`, vía el PR #1) aún
-      contiene el CV con el teléfono y el correo en `index.html`. Los archivos actuales están
-      limpios. Solución recomendada: hacer el repo **privado** (Vercel sigue desplegando y la
-      web sigue siendo pública). Reescribir `main` no basta: GitHub conserva `refs/pull/1/head`.
-- [ ] Borrar la rama `claude/tender-lovelace-ln7mua` cuando no se use.
 - [ ] Opcional: dominio propio en Vercel (Domains → ➕ y configurar DNS).
 - [ ] Opcional: imagen Open Graph (`og:image`) para cuando se comparta el enlace.
 
@@ -33,5 +29,3 @@
   botón principal "Message me on LinkedIn" + GitHub + CV. En el CV, la línea de contacto es
   "Barcelona, Spain (GMT+1) · linkedin.com/in/…" con enlace.
 - Primero se preparó un despliegue en GitHub Pages; se quitó al elegir Vercel.
-- Intento de reescribir el historial para borrar el commit con datos personales:
-  bloqueado (force push no permitido en la sesión). Ver "Pendiente".

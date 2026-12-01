@@ -1,42 +1,31 @@
-# rodrigoportillo
+# Rodrigo Portillo · Portfolio
 
-Web personal de Rodrigo Portillo. Sitio estático, sin build: HTML, CSS y JS planos.
+Personal site of Rodrigo Portillo, AI Product Owner and product builder in Barcelona.
 
-Publicada en https://rodrigoportillo.vercel.app. Contexto para trabajar con Claude: `CLAUDE.md`;
-historial y pendientes: `docs/BITACORA.md`.
+**Live: [rodrigoportillo.vercel.app](https://rodrigoportillo.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/rodrigo-portillo-b22568b7) · [CV](cv.pdf)
 
-La idea de diseño es un tablero tipo Linear: cada rol y proyecto es un *ticket*, y el
-color y una línea de cinco segmentos que se va llenando indican su estado (Inbox → Ready → In progress →
-In review → Done).
+<p>
+  <img src="docs/screenshot.png" alt="Portfolio home page on desktop" width="72%">
+  <img src="docs/screenshot-mobile.png" alt="Portfolio home page on mobile" width="24%">
+</p>
 
-## Estructura
+## The idea
 
-```
-index.html            Contenido de la página
-404.html              Página de error
-cv.pdf                CV descargable
-assets/css/styles.css Estilos (variables de color y tipografía en :root)
-assets/js/main.js     Roadmap (Gantt) y barra sticky
-assets/favicon.svg    Favicon
-```
+The site reads like a product board. Every role and project is a ticket, and its state is shown by colour and a five-segment line that fills up: Inbox → Ready → In progress → In review → Done. Active work comes first; finished work is a compact log, and the full detail lives in the CV.
 
-## Desarrollo local
+## How it's built
+
+- Plain HTML, CSS and JavaScript. No framework, no build step, no dependencies.
+- The roadmap Gantt is drawn in JavaScript from a single data array; the "now" line and the end of the axis are computed from today's date, so nothing goes stale.
+- Colour lives only in CSS: each state sets two tokens through a `data-s` attribute, shared by the ticket bars and the Gantt.
+- Responsive at 900 px and 620 px, checked on desktop and iPhone with Playwright before every change.
+- Deployed on Vercel, with a preview URL for every pull request.
+- Built with Claude Code. [`CLAUDE.md`](CLAUDE.md) holds the working rules for the agent, and [`docs/BITACORA.md`](docs/BITACORA.md) is the decision log.
+
+## Run it locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Y abre http://localhost:8000.
-
-## Dónde se edita cada cosa
-
-- **Textos de los tickets, "How I work" y log de "Done"**: `index.html`.
-- **Roadmap / Gantt**: array `rows` en `assets/js/main.js`. La línea "now" y el final
-  del eje se calculan solos a partir de la fecha actual.
-- **Colores de estado**: variables `--s1`…`--s5` en `styles.css`, aplicadas con `data-s="1..5"`.
-
-## Despliegue
-
-En **Vercel** (proyecto `rodrigoportillo`, dominio `rodrigoportillo.vercel.app`).
-Cada push a `main` se publica solo; cada pull request genera una URL de vista previa.
-Es un sitio estático: sin comando de build y con el directorio raíz como salida.
+Then open http://localhost:8000.
